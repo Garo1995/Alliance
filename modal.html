@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .pages__modal > button {
+        margin-top: 10px;
+    }
+</style>
+<body>
+
+<div class="pages__modal">
+    <button data-val="modal" class="open_modal btn">Обратный звонок</button>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="contact__nect">
+                    <strong>Обратный звонок</strong>
+                    <p>
+                        Оставьте заявку, и наш менеджер свяжется с Вами  в ближайшее время                    </p>
+                    <form>
+                        <div class="connect__inp">
+                            <label>
+                                <input type="text" placeholder="Ваше имя">
+                            </label>
+                        </div>
+                        <div class="connect__inp">
+                            <label>
+                                <input type="text" placeholder="Мобильный телефон" pattern="\+7 \(\d{3}\)-\d{3}-\d{2}-\d{2}" class="phone">
+                            </label>
+                        </div>
+                        <div class="connect__btn">
+                            <label class="checkcontainer">
+                                <small>
+                                    Заполняя форму, я соглашаюсь с <a href="#">политикой конфиденциальности</a>
+                                </small>
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                            </label>
+                            <button class="btn">Перезвоните мне</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button data-val="modal-error" class="open_modal btn">Ошибка заполения поля</button>
+    <div id="modal-error" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="contact__nect">
+                    <strong>Обратный звонок</strong>
+                    <p>
+                        Оставьте заявку, и наш менеджер свяжется с Вами  в ближайшее время                    </p>
+                    <form>
+                        <div class="connect__inp contact-error">
+                            <label>
+                                <input type="text" placeholder="Ваше имя">
+                            </label>
+                            <p>*Неправильно заполнено поле</p>
+                        </div>
+                        <div class="connect__inp">
+                            <label>
+                                <input type="text" placeholder="Мобильный телефон" pattern="\+7 \(\d{3}\)-\d{3}-\d{2}-\d{2}" class="phone">
+                            </label>
+                        </div>
+                        <div class="connect__btn">
+                            <div class="check-err">
+                                <label class="checkcontainer">
+                                    <small>
+                                        Заполняя форму, я соглашаюсь с <a href="#">политикой конфиденциальности</a>
+                                    </small>
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <p>*Не заполнено поле</p>
+                            </div>
+                            <button class="btn">Перезвоните мне</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button data-val="thanks-app" class="open_modal btn">Спасибо за заявку</button>
+    <div id="thanks-app" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="contact__nect">
+                    <strong>Спасибо за заявку.</strong>
+                    <p>
+                        Наш менеджер свяжется с Вами в ближайшее время
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<script src="assets/js/jquery-3.2.1.min.js"></script>
+<script src="assets/js/jquery.mask.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

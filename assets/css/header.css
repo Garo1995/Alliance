@@ -1,0 +1,170 @@
+header{
+    background: #0C1F3E;
+}
+
+.header__main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 13px 0;
+}
+
+
+
+.header__text{
+    max-width: 480px;
+    width: 100%;
+}
+.header__text p{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #CCD5E6;
+}
+.header__fl{
+    display: flex;
+    align-items: center;
+}
+.content__block{
+    padding-top: 19px;
+}
+.header__phone a{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    transition: 0.3s;
+    display: block;
+    white-space: nowrap;
+}
+.header__phone a + a {
+    margin-top: 3px;
+}
+.header__phone a:hover{
+    color: #2E6ED5;
+}
+.header__mail{
+    margin-left: 39px;
+}
+.header__mail span{
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 18px;
+    color: #A1ACBF;
+}
+.header__mail a{
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 22px;
+    color: #FFFFFF;
+    border-bottom: 1px solid #FFFFFF;
+    transition: 0.3s;
+    display: block;
+    margin-top: 4px;
+}
+.header__mail a:hover{
+    border-bottom: 1px solid transparent;
+}
+.header__soc {
+    display: flex;
+    align-items: center;
+    margin: 0 4px 0 32px;
+}
+.header__href{
+    display: flex;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+.header__href i{
+    color: #FFFFFF;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.header__href:hover i{
+    color: #2E6ED5;
+}
+.header__fon{
+    background: #FFFFFF;
+    padding: 15px 0;
+}
+.header__search{
+    width: 100%;
+}
+.header__search label{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.header__search label input{
+    background: #FFFFFF;
+    border: 1px solid #D5DCE7;
+    border-radius: 50px;
+    width: 100%;
+    height: 36px;
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 16px;
+    color: #363F4E;
+}
+.header__search label input::placeholder{
+    color: #A1ACBF;
+
+}
+.btn-search{
+    width: 58px;
+    height: 36px;
+    background: #2E6ED5;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 0;
+}
+.btn-search i{
+    color: #FFFFFF;
+    font-size: 20px;
+}
+header .btn{
+    padding: 13px 26px;
+}
+
+@media (max-width: 1430px){
+    .header__mail {
+        margin-left: 20px;
+    }
+    .header__soc {
+        margin: 0 4px 0 16px;
+    }
+    .header__href {
+        margin-right: 15px;
+    }
+
+}
+@media (max-width: 1299px){
+    .header__mail {
+        margin-left: 40px;
+    }
+    .header__soc {
+        margin: 0 4px 0 30px;
+    }
+}
+@media (max-width: 760px){
+    .header__mail {
+        display: none;
+    }
+}
+@media (max-width: 570px){
+    .header__phone{
+        display: none;
+    }
+
+}
+@media (max-width: 430px){
+    .header__soc {
+        display: none;
+    }
+}

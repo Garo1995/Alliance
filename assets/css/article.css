@@ -1,0 +1,327 @@
+.error-block{
+    margin-top: 23px;
+}
+.error-block p{
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 19px;
+    color: #474D58;
+    margin-top: 7px;
+}
+.error__str{
+    margin: 40px 0 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.error__str strong{
+    display: block;
+    font-weight: 700;
+    font-size: 160px;
+    line-height: 201px;
+    color: #23394D;
+}
+.error__str span{
+    color: #2E6ED5;
+}
+
+
+.article__main{
+    margin-top: 30px;
+    color: #363F4E;
+    margin-bottom: 60px;
+}
+.article__main h1{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 30px;
+    text-transform: uppercase;
+}
+.article__photo{
+    display: flex;
+    margin-top: 30px;
+}
+.article__main p{
+    margin-top: 30px;
+}
+.article__main p a{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    text-decoration-line: underline;
+    transition: 0.3s;
+    color: #1D57B4;
+}
+
+.article__main h2{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 28px;
+    margin-top: 40px;
+}
+.article__main h3{
+    margin-top: 23px;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 25px;
+
+}
+.article__main h4{
+    margin-top: 23px;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 23px;
+}
+.article__main h5{
+    margin-top: 23px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+}
+.article__link{
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+}
+.article__link a{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    text-decoration-line: underline;
+    transition: 0.3s;
+    color: #1D57B4;
+    display: flex;
+    margin-right: 30px;
+}
+.article__link a:hover{
+    text-decoration-line: unset;
+}
+.article__fl{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+}
+.article__text{
+    max-width: 650px;
+    width: 100%;
+    margin-right: 30px;
+}
+.article__auto{
+    max-width: 665px;
+    width: 100%;
+    display: flex;
+}
+.bulleted-list{
+    margin-top: 50px;
+}
+.bulleted-list strong, .numbered-list strong{
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 23px;
+    color: #363F4E;
+}
+.bulleted-list ul{
+    margin-top: 30px;
+    padding-left: 20px;
+}
+.bulleted-list ul li, .numbered-list ul li{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 25px;
+    color: #474D58;
+    margin-top: 25px;
+}
+.bulleted-list ul li{
+    position: relative;
+    padding-left: 20px;
+}
+.bulleted-list ul li:before{
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: -10px;
+    background-image: url("../img/marker_list.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 10px;
+    height: 10px;
+
+}
+
+.numbered-list{
+    margin-top: 50px;
+
+}
+.numbered-list ul {
+    margin-top: 30px;
+    padding-left: 31px;
+    list-style: decimal;
+}
+.numbered-list ul li{
+    padding-left: 20px;
+}
+.art-parts__fl{
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    justify-content: space-between;
+}
+.art-parts__fl .article__text {
+    margin-right: 0;
+    margin-left: 20px;
+}
+.article__picture{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.article__picture .article__auto + .article__auto{
+    margin-left: 20px;
+}
+.article__gallery{
+    display: flex;
+    margin-bottom: 30px;
+}
+.gallery-box{
+    max-width: 322px;
+    width: 100%;
+    height: 245px;
+    display: flex;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+.gallery-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.gallery-box:last-child{
+    margin-right: 0;
+}
+@media (max-width: 1200px){
+    .article__main p {
+        margin-top: 20px;
+    }
+    .article__gallery {
+        flex-wrap: wrap;
+    }
+    .gallery-box {
+        max-width: 300px;
+    }
+}
+@media (max-width: 991px){
+    .article__main h1 {
+        font-size: 22px;
+    }
+    .article__photo {
+        margin-top: 20px;
+    }
+    .article__main p {
+        margin-top: 15px;
+    }
+    .article__main h2 {
+        font-size: 20px;
+        line-height: 26px;
+        margin-top: 25px;
+    }
+    .article__main h3 {
+        font-size: 18px;
+    }
+    .article__fl {
+        margin-top: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .article__text {
+        max-width: 100%;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    .bulleted-list {
+        margin-top: 30px;
+    }
+    .bulleted-list ul li, .numbered-list ul li {
+        margin-top: 15px;
+    }
+    .art-parts__fl {
+        align-items: flex-start;
+        margin-top: 20px;
+        flex-direction: column-reverse;
+    }
+    .article__picture {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .article__picture .article__auto + .article__auto {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    .art-parts__fl .article__text {
+        margin-right: 0;
+        margin-left: 0;
+    }
+}
+@media (max-width: 760px){
+    .numbered-list ul li {
+        padding-left: 10px;
+    }
+    .gallery-box {
+        max-width: 250px;
+        height: 210px;
+        margin-right: 15px;
+        margin-top: 15px;
+    }
+}
+@media (max-width: 570px){
+    .article__main{
+        margin-top: 25px;
+        margin-bottom: 30px;
+    }
+    .article__photo {
+        height: 220px;
+    }
+    .article__photo img{
+        width: 100%;
+        object-fit: cover;
+    }
+    .article__link a {
+        margin-right: 10px;
+    }
+    .article__link {
+        margin-top: 15px;
+    }
+    .article__fl {
+        margin-top: 0;
+    }
+    .bulleted-list ul {
+        margin-top: 20px;
+        padding-left: 10px;
+    }
+    .bulleted-list ul li {
+        padding-left: 11px;
+    }
+    .numbered-list {
+        margin-top: 25px;
+    }
+    .numbered-list ul {
+        margin-top: 20px;
+        padding-left: 20px;
+        list-style: decimal;
+    }
+    .article__gallery {
+        flex-direction: column;
+    }
+    .gallery-box {
+        max-width: 100%;
+        height: 230px;
+        margin-right: 0;
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+
+}
